@@ -32,4 +32,281 @@
   .swatch-strip div{flex:1;}
   .s-mint{background:var(--mint);}
   .s-pink{background:var(--pink);}
-  .s-verm{background:var(--vermillion
+  .s-verm{background:var(--vermillion);}
+  .s-ink{background:var(--ink);}
+  .s-paper{background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+
+  header{padding:88px 0 64px; border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--vermillion); margin-bottom:22px; display:flex; align-items:center; gap:8px;}
+  h1.hero{font-size:clamp(36px, 6vw, 66px); line-height:1.06; max-width:840px; margin-bottom:28px;}
+  .hero-sub{max-width:580px; font-size:17px; color:var(--ink-muted); margin-bottom:40px;}
+  .hero-meta{display:flex; flex-wrap:wrap; gap:30px; font-family:'IBM Plex Mono', monospace; font-size:12.5px; color:var(--ink-muted);}
+  .hero-meta i{font-size:15px; margin-right:6px; color:var(--vermillion); vertical-align:-2px;}
+  .hero-meta span{color:var(--ink); font-weight:500;}
+
+  section{padding:72px 0; position:relative;}
+  section.mint{background:var(--mint);}
+  section.pink{background:var(--pink);}
+  .section-head{display:flex; align-items:center; gap:14px; margin-bottom:48px;}
+  .section-head i{font-size:20px; color:var(--vermillion);}
+  .section-head .eyebrow{margin-bottom:0; color:var(--vermillion);}
+  .section-head h2{font-size:30px;}
+
+  .strip{display:grid; grid-template-columns:repeat(4, 1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .strip .cell{padding:24px 20px; border-right:1px solid var(--line);}
+  .strip .cell:last-child{border-right:none;}
+  .strip .cell i{font-size:18px; color:var(--vermillion); margin-bottom:10px; display:block;}
+  .strip .cell .value{font-size:14px; color:var(--ink);}
+
+  .case{padding:44px 0; border-bottom:1px solid var(--line);}
+  .case:last-child{border-bottom:none;}
+  .case-head{display:flex; align-items:center; gap:16px; margin-bottom:20px; flex-wrap:wrap;}
+  .case-head i{font-size:22px; color:var(--vermillion);}
+  .case-tag{font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--vermillion); text-transform:uppercase; letter-spacing:.08em;}
+  .case-title{font-size:26px;}
+  .case-body{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+  .case-body h4{font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-muted); margin-bottom:8px;}
+  .case-body p{font-size:15px; color:var(--ink-muted); max-width:460px;}
+  .case-outcome{background:var(--paper); border:1px solid var(--line); padding:22px 26px; font-size:14.5px; align-self:start; border-radius:2px;}
+  .case-outcome strong{color:var(--vermillion); font-weight:600; display:block; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px;}
+  .skills-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px;}
+  .skill-pill{font-family:'IBM Plex Mono', monospace; font-size:11.5px; padding:6px 14px; border:1px solid var(--line); color:var(--ink); background:var(--paper);}
+
+  .stack-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .stack-item{background:var(--paper); padding:22px 22px;}
+  .stack-item .cat{display:flex; align-items:center; gap:8px; font-family:'IBM Plex Mono', monospace; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--vermillion); margin-bottom:12px;}
+  .stack-item .cat i{font-size:15px;}
+  .stack-item ul{list-style:none; font-size:14px;}
+  .stack-item li{padding:3px 0;}
+
+  .avnet{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); margin-top:8px;}
+  .avnet-cell{background:var(--paper); padding:28px 26px;}
+  .avnet-cell .num{font-family:'IBM Plex Mono', monospace; font-size:34px; color:var(--vermillion); font-weight:500; margin-bottom:6px;}
+  .avnet-cell .cap{font-size:13.5px; color:var(--ink-muted);}
+
+  footer{padding:72px 0 40px;}
+  footer h2{font-size:32px; max-width:600px; margin-bottom:34px;}
+  .contact-row{display:flex; flex-wrap:wrap; gap:34px; margin-bottom:52px;}
+  .contact-item{display:flex; align-items:center; gap:12px;}
+  .contact-item i{font-size:18px; color:var(--vermillion);}
+  .contact-item .label{font-family:'IBM Plex Mono', monospace; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-muted); margin-bottom:4px;}
+  .contact-item a, .contact-item span.v{font-size:15px; color:var(--ink);}
+  .foot-bottom{border-top:1px solid var(--line); padding-top:20px; display:flex; justify-content:space-between; font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-muted); flex-wrap:wrap; gap:8px;}
+
+  @media (max-width:760px){
+    .wrap{padding:0 20px;}
+    .strip{grid-template-columns:1fr 1fr;}
+    .strip .cell{border-bottom:1px solid var(--line);}
+    .case-body{grid-template-columns:1fr; gap:16px;}
+    .stack-grid{grid-template-columns:1fr;}
+    .avnet{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<div class="swatch-strip"><div class="s-mint"></div><div class="s-pink"></div><div class="s-verm"></div><div class="s-ink"></div></div>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Betsy Corona · Brand-to-demand marketing</p>
+    <h1 class="hero">Brand isn't the opposite of demand — it's the <em>system</em> that makes demand cheaper.</h1>
+    <p class="hero-sub">Senior Brand Marketing Specialist building the AI-powered systems and measurement workflows that connect brand work to pipeline — even when last-click attribution won't count it.</p>
+    <div class="hero-meta">
+      <div><i class="ti ti-map-pin"></i>Based in <span>Dallas–Fort Worth, TX</span> · Remote-open</div>
+      <div><i class="ti ti-language"></i>Bilingual <span>English / Español</span></div>
+      <div><i class="ti ti-target-arrow"></i><span>6 years</span> B2B marketing, Fortune 500</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="strip">
+      <div class="cell"><i class="ti ti-briefcase"></i><div class="value">Senior Brand Marketing Specialist, Insight Enterprises</div></div>
+      <div class="cell"><i class="ti ti-route"></i><div class="value">Demand generation, ABM, paid media, brand strategy</div></div>
+      <div class="cell"><i class="ti ti-tools"></i><div class="value">Builder of AI agents &amp; reporting systems — no dev background</div></div>
+      <div class="cell"><i class="ti ti-bulb"></i><div class="value">Mental availability compounds long after the click</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="mint">
+  <div class="wrap">
+    <div class="section-head">
+      <i class="ti ti-stack-2"></i>
+      <div>
+        <div class="eyebrow">Case studies</div>
+        <h2>Systems built from scratch</h2>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <i class="ti ti-robot"></i>
+        <span class="case-tag">AI systems</span>
+        <h3 class="case-title">Campaign analytics agent</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <h4>The gap</h4>
+          <p>Campaign reporting was manual and slow, and the tools that would normally close that gap — like Adobe CJA — sat outside my access. Insight needed a faster read on campaign performance, without waiting on a data team.</p>
+          <h4 style="margin-top:20px;">What I built</h4>
+          <p>An AI agent in Microsoft Copilot Studio, orchestrated with Power Automate, that pulls and interprets campaign performance on demand — no engineering ticket required. Self-taught, built from the marketing side of the table.</p>
+          <div class="skills-row">
+            <span class="skill-pill">Copilot Studio</span>
+            <span class="skill-pill">Power Automate</span>
+            <span class="skill-pill">AI agent orchestration</span>
+          </div>
+        </div>
+        <div class="case-outcome">
+          <strong>Signal, not self-report</strong>
+          A director on another team asked to have the agent cloned for their own group — the kind of validation that doesn't show up on a performance report.
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <i class="ti ti-search"></i>
+        <span class="case-tag">Measurement</span>
+        <h3 class="case-title">Branded search reporting workflow</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <h4>The gap</h4>
+          <p>No CDP or Customer Journey Analytics access meant brand campaign impact on search behavior had no clean way to get measured or reported monthly.</p>
+          <h4 style="margin-top:20px;">What I built</h4>
+          <p>A recurring workflow pulling BrightEdge and Google Search Console data, filtered and structured by hand, then run through an LLM to surface trends and generate a monthly brand-impact report. I also partner quarterly with our Content Specialist to select branded keywords for the Web team's SEO strategy.</p>
+          <div class="skills-row">
+            <span class="skill-pill">BrightEdge</span>
+            <span class="skill-pill">Google Search Console</span>
+            <span class="skill-pill">LLM-assisted analysis</span>
+            <span class="skill-pill">SEO keyword strategy</span>
+          </div>
+        </div>
+        <div class="case-outcome">
+          <strong>A measurement proxy, built by hand</strong>
+          Not an automated pipeline — a disciplined monthly practice that gives brand a number to point to when last-click won't.
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <i class="ti ti-calendar-event"></i>
+        <span class="case-tag">Events</span>
+        <h3 class="case-title">Event scorecard &amp; lead operations</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <h4>The gap</h4>
+          <p>Events had budget and energy behind them but no consistent way to say what they were worth — every event judged on its own terms, and leads moving from badge scan to CRM inconsistently.</p>
+          <h4 style="margin-top:20px;">What I built</h4>
+          <p>Co-designed a standardized North America event scorecard with the Global Events Manager, turning event performance into something comparable and defensible in a budget conversation. I also run event lead operations directly — list cleanup, Marketo program setup, and sync to Salesforce — on a regular cadence.</p>
+          <div class="skills-row">
+            <span class="skill-pill">Measurement design</span>
+            <span class="skill-pill">Marketo</span>
+            <span class="skill-pill">Salesforce</span>
+          </div>
+        </div>
+        <div class="case-outcome">
+          <strong>Built with, not for</strong>
+          A framework co-owned with the events team, and lead ops I run hands-on — not handed off.
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <i class="ti ti-target-arrow"></i>
+        <span class="case-tag">Demand &amp; ABM</span>
+        <h3 class="case-title">Multi-channel campaign execution</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <h4>What I own</h4>
+          <p>End-to-end execution across paid social (LinkedIn, Meta), brand and demand programs, and partner/co-marketing initiatives — built and managed in Marketo and Salesforce, with regular A/B testing on subject lines and messaging.</p>
+          <h4 style="margin-top:20px;">Agency &amp; budget</h4>
+          <p>Co-manage the paid media agency relationship on the reporting and performance side, weighing in on budget allocation alongside the Sr. Manager who owns final spend decisions.</p>
+          <div class="skills-row">
+            <span class="skill-pill">Paid social</span>
+            <span class="skill-pill">A/B testing</span>
+            <span class="skill-pill">Agency management</span>
+          </div>
+        </div>
+        <div class="case-outcome">
+          <strong>Execution and strategy, together</strong>
+          Comfortable owning the day-to-day while shaping the channel strategy behind it.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <i class="ti ti-chart-bar"></i>
+      <div>
+        <div class="eyebrow">Track record</div>
+        <h2>Avnet, 2020–2022</h2>
+      </div>
+    </div>
+    <div class="avnet">
+      <div class="avnet-cell">
+        <div class="num">$131M</div>
+        <div class="cap">Gross profit pipeline supported through lead handoff quality and sales feedback loops</div>
+      </div>
+      <div class="avnet-cell">
+        <div class="num">+15%</div>
+        <div class="cap">Year-over-year lift in marketing-qualified leads through refined targeting and nurture</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pink">
+  <div class="wrap">
+    <div class="section-head">
+      <i class="ti ti-layers-intersect"></i>
+      <div>
+        <div class="eyebrow">Stack</div>
+        <h2>Tools &amp; grounding</h2>
+      </div>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-item">
+        <div class="cat"><i class="ti ti-apps"></i>Platforms</div>
+        <ul><li>Marketo</li><li>Salesforce</li><li>Adobe Analytics</li><li>Power BI</li><li>BrightEdge</li></ul>
+      </div>
+      <div class="stack-item">
+        <div class="cat"><i class="ti ti-bolt"></i>Building &amp; automation</div>
+        <ul><li>Microsoft Copilot Studio</li><li>Power Automate</li><li>AI agent orchestration</li><li>LLM-assisted reporting</li></ul>
+      </div>
+      <div class="stack-item">
+        <div class="cat"><i class="ti ti-book"></i>Grounded in</div>
+        <ul><li>Ehrenberg-Bass Institute</li><li>Binet &amp; Field</li><li>Analytic Partners</li><li>WARC</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's talk about what <em>brand-to-demand</em> should actually look like.</h2>
+    <div class="contact-row">
+      <div class="contact-item"><i class="ti ti-mail"></i><div><div class="label">Email</div><a href="mailto:12thbetsy@gmail.com">12thbetsy@gmail.com</a></div></div>
+      <div class="contact-item"><i class="ti ti-phone"></i><div><div class="label">Phone</div><span class="v">469-403-5298</span></div></div>
+      <div class="contact-item"><i class="ti ti-brand-linkedin"></i><div><div class="label">LinkedIn</div><a href="https://www.linkedin.com/in/betsy-corona/">linkedin.com/in/betsy-corona</a></div></div>
+      <div class="contact-item"><i class="ti ti-map-pin"></i><div><div class="label">Location</div><span class="v">Dallas–Fort Worth, TX · Remote-open</span></div></div>
+    </div>
+    <div class="foot-bottom">
+      <span>Betsy Corona · Brand-to-demand marketing</span>
+      <span>Built to be read on a phone in a hiring manager's inbox</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
